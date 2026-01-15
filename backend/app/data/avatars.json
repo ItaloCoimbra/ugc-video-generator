@@ -1,0 +1,148 @@
+{
+  "avatars": [
+    {
+      "id": "avatar_001",
+      "name": "Sofia",
+      "style": "Casual",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/sofia.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/sofia.png",
+      "description": "Young woman, 25-30, casual style, friendly warm smile, long brown hair",
+      "tags": ["female", "young", "casual", "friendly", "brunette"],
+      "niches": ["skincare", "lifestyle", "fashion", "food", "beauty"],
+      "settings_affinity": ["quarto", "sala", "cozinha", "banheiro"],
+      "default_tone": "casual"
+    },
+    {
+      "id": "avatar_002",
+      "name": "Lucas",
+      "style": "Tech",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/lucas.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/lucas.png",
+      "description": "Young man, 25-30, tech enthusiast look, glasses, casual smart attire",
+      "tags": ["male", "young", "tech", "professional", "glasses"],
+      "niches": ["tech", "lifestyle", "home"],
+      "settings_affinity": ["escritorio", "sala", "mesa_trabalho"],
+      "default_tone": "profissional"
+    },
+    {
+      "id": "avatar_003",
+      "name": "Marina",
+      "style": "Fitness",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/marina.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/marina.png",
+      "description": "Athletic woman, 25-35, sporty look, ponytail, energetic expression",
+      "tags": ["female", "athletic", "fitness", "energetic", "sporty"],
+      "niches": ["fitness", "lifestyle", "food"],
+      "settings_affinity": ["academia", "ar_livre", "cozinha"],
+      "default_tone": "entusiasta"
+    },
+    {
+      "id": "avatar_004",
+      "name": "Rafael",
+      "style": "Professional",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/rafael.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/rafael.png",
+      "description": "Professional man, 30-40, confident look, well-groomed, business casual",
+      "tags": ["male", "professional", "mature", "confident", "business"],
+      "niches": ["tech", "lifestyle", "home"],
+      "settings_affinity": ["escritorio", "sala", "mesa_trabalho"],
+      "default_tone": "profissional"
+    },
+    {
+      "id": "avatar_005",
+      "name": "Julia",
+      "style": "Beauty",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/julia.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/julia.png",
+      "description": "Young woman, 20-28, glamorous look, perfect makeup, stylish",
+      "tags": ["female", "young", "glamorous", "beauty", "stylish"],
+      "niches": ["beauty", "skincare", "fashion", "lifestyle"],
+      "settings_affinity": ["banheiro", "quarto", "penteadeira"],
+      "default_tone": "entusiasta"
+    },
+    {
+      "id": "avatar_006",
+      "name": "Pedro",
+      "style": "Casual",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/pedro.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/pedro.png",
+      "description": "Young man, 22-28, friendly casual look, approachable, everyday style",
+      "tags": ["male", "young", "casual", "friendly", "approachable"],
+      "niches": ["food", "lifestyle", "tech", "home"],
+      "settings_affinity": ["cozinha", "sala", "quarto"],
+      "default_tone": "casual"
+    },
+    {
+      "id": "avatar_007",
+      "name": "Camila",
+      "style": "Fashion",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/camila.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/camila.png",
+      "description": "Young woman, 22-30, fashion-forward, trendy outfit, confident pose",
+      "tags": ["female", "young", "fashion", "trendy", "confident"],
+      "niches": ["fashion", "beauty", "lifestyle"],
+      "settings_affinity": ["quarto", "loja", "rua", "sala"],
+      "default_tone": "casual"
+    },
+    {
+      "id": "avatar_008",
+      "name": "Ana",
+      "style": "Home",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/ana.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/ana.png",
+      "description": "Woman, 30-40, warm motherly look, cozy style, welcoming smile",
+      "tags": ["female", "mature", "warm", "motherly", "cozy"],
+      "niches": ["home", "food", "lifestyle"],
+      "settings_affinity": ["cozinha", "sala", "quarto"],
+      "default_tone": "casual"
+    },
+    {
+      "id": "avatar_009",
+      "name": "Bruno",
+      "style": "Fitness",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/bruno.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/bruno.png",
+      "description": "Athletic man, 25-35, muscular build, sporty attire, motivational look",
+      "tags": ["male", "athletic", "fitness", "muscular", "motivational"],
+      "niches": ["fitness", "food", "lifestyle"],
+      "settings_affinity": ["academia", "ar_livre", "cozinha"],
+      "default_tone": "entusiasta"
+    },
+    {
+      "id": "avatar_010",
+      "name": "Isabella",
+      "style": "Skincare",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/isabella.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/isabella.png",
+      "description": "Young woman, 23-30, glowing skin, natural beauty, minimal makeup",
+      "tags": ["female", "young", "natural", "glowing", "minimal"],
+      "niches": ["skincare", "beauty", "lifestyle"],
+      "settings_affinity": ["banheiro", "quarto", "penteadeira"],
+      "default_tone": "casual"
+    },
+    {
+      "id": "avatar_011",
+      "name": "Gabriel",
+      "style": "Lifestyle",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/gabriel.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/gabriel.png",
+      "description": "Young man, 25-32, laid-back style, creative look, friendly vibe",
+      "tags": ["male", "young", "creative", "laid-back", "friendly"],
+      "niches": ["lifestyle", "tech", "food", "home"],
+      "settings_affinity": ["sala", "quarto", "ar_livre", "cafe"],
+      "default_tone": "casual"
+    },
+    {
+      "id": "avatar_012",
+      "name": "Larissa",
+      "style": "Food",
+      "image_url": "https://res.cloudinary.com/demo/image/upload/v1/ugc_avatars/larissa.png",
+      "thumbnail_url": "https://res.cloudinary.com/demo/image/upload/c_thumb,w_200/v1/ugc_avatars/larissa.png",
+      "description": "Young woman, 25-35, foodie look, apron style, enthusiastic expression",
+      "tags": ["female", "foodie", "enthusiastic", "cooking", "warm"],
+      "niches": ["food", "home", "lifestyle"],
+      "settings_affinity": ["cozinha", "restaurante", "sala"],
+      "default_tone": "divertido"
+    }
+  ]
+}

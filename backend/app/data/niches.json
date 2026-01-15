@@ -1,0 +1,129 @@
+{
+  "niches": [
+    {
+      "id": "skincare",
+      "name": "Skincare",
+      "name_pt": "Cuidados com a Pele",
+      "description": "Produtos de cuidados com a pele, cremes, serums, etc.",
+      "default_settings": ["banheiro", "quarto", "penteadeira"],
+      "default_tone": "casual",
+      "example_dialogues": [
+        "Gente, esse produto mudou minha rotina de skincare!",
+        "Olha so como minha pele ficou depois de usar isso!",
+        "Eu nao acreditava, mas funciona mesmo!"
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "name_pt": "Tecnologia",
+      "description": "Gadgets, eletronicos, acessorios tech",
+      "default_settings": ["escritorio", "mesa_trabalho", "sala"],
+      "default_tone": "profissional",
+      "example_dialogues": [
+        "Finalmente achei um gadget que realmente funciona!",
+        "Isso aqui mudou completamente minha produtividade.",
+        "Deixa eu mostrar pra voces esse produto incrivel."
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "name_pt": "Fitness",
+      "description": "Suplementos, equipamentos, roupas de academia",
+      "default_settings": ["academia", "ar_livre", "cozinha"],
+      "default_tone": "entusiasta",
+      "example_dialogues": [
+        "Esse produto ta me ajudando demais nos treinos!",
+        "Gente, os resultados sao reais!",
+        "Se voce treina, precisa conhecer isso!"
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "name_pt": "Alimentacao",
+      "description": "Alimentos, bebidas, suplementos alimentares",
+      "default_settings": ["cozinha", "restaurante", "sala"],
+      "default_tone": "divertido",
+      "example_dialogues": [
+        "Voces precisam experimentar isso!",
+        "O sabor e incrivel, serio!",
+        "Achei meu novo favorito!"
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "name_pt": "Moda",
+      "description": "Roupas, acessorios, calcados",
+      "default_settings": ["quarto", "loja", "rua"],
+      "default_tone": "casual",
+      "example_dialogues": [
+        "Olha esse look que montei!",
+        "A qualidade e surreal pelo preco!",
+        "Ja virou minha peca favorita!"
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "Lifestyle",
+      "name_pt": "Estilo de Vida",
+      "description": "Produtos variados do dia a dia",
+      "default_settings": ["sala", "quarto", "ar_livre"],
+      "default_tone": "casual",
+      "example_dialogues": [
+        "Isso aqui virou essencial na minha rotina!",
+        "Nao vivo mais sem esse produto!",
+        "Melhor compra que fiz!"
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home",
+      "name_pt": "Casa",
+      "description": "Produtos para casa, decoracao, organizacao",
+      "default_settings": ["sala", "cozinha", "quarto"],
+      "default_tone": "casual",
+      "example_dialogues": [
+        "Olha como ficou minha casa com isso!",
+        "Organizacao de outro nivel!",
+        "Transformou meu espaco completamente!"
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "Beauty",
+      "name_pt": "Beleza",
+      "description": "Maquiagem, cabelo, unhas",
+      "default_settings": ["banheiro", "penteadeira", "quarto"],
+      "default_tone": "entusiasta",
+      "example_dialogues": [
+        "Esse produto e um must-have!",
+        "A pigmentacao e absurda!",
+        "Melhor custo-beneficio que ja achei!"
+      ]
+    }
+  ],
+  "settings": [
+    {"id": "quarto", "name": "Quarto", "description": "Bedroom setting"},
+    {"id": "sala", "name": "Sala", "description": "Living room setting"},
+    {"id": "cozinha", "name": "Cozinha", "description": "Kitchen setting"},
+    {"id": "banheiro", "name": "Banheiro", "description": "Bathroom setting"},
+    {"id": "escritorio", "name": "Escritorio", "description": "Office setting"},
+    {"id": "academia", "name": "Academia", "description": "Gym setting"},
+    {"id": "ar_livre", "name": "Ao ar livre", "description": "Outdoor setting"},
+    {"id": "restaurante", "name": "Restaurante", "description": "Restaurant setting"},
+    {"id": "loja", "name": "Loja", "description": "Store setting"},
+    {"id": "rua", "name": "Rua", "description": "Street setting"},
+    {"id": "penteadeira", "name": "Penteadeira", "description": "Vanity setting"},
+    {"id": "mesa_trabalho", "name": "Mesa de Trabalho", "description": "Desk setting"},
+    {"id": "cafe", "name": "Cafe", "description": "Coffee shop setting"}
+  ],
+  "tones": [
+    {"id": "casual", "name": "Casual", "description": "Relaxed and friendly"},
+    {"id": "entusiasta", "name": "Entusiasta", "description": "Excited and energetic"},
+    {"id": "profissional", "name": "Profissional", "description": "Professional and informative"},
+    {"id": "divertido", "name": "Divertido", "description": "Fun and playful"}
+  ]
+}
